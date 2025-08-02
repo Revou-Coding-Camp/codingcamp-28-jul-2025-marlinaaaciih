@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bilavea Beauty</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <div class="logo-title">
+      <img src="aciih.jpg" alt="Bilavea Logo" class="logo" />
+      <h1>Marlina Fragrance Co.</h1>
+    </div>
+   <nav class="navbar">
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#profile">Our Profile</a></li>
+    <li><a href="#portofolio">Portofolio</a></li>
+    <li><a href="#messageForm">Message Us</a></li>
+  </ul>
+</nav>
+
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Welcome to Marlina Fragrance Co.</h2>
+      <p>Marlina Perfume — a timeless scent that captures elegance in every drop.</p>
+    </div>
+  </section>
+
+  <!-- Our Profile -->
+  <section id="profile" class="our-profile">
+    <h2>Our Profile</h2>
+    <br/>
+    <p>
+      Dengan bahan-bahan pilihan berkualitas tinggi dan proses produksi yang mengedepankan standar internasional, Marlina Fragrance Co berkomitmen untuk memberikan pengalaman harum yang istimewa bagi setiap pelanggan. Kami percaya bahwa setiap aroma memiliki cerita—dan di Marlina, kami membantu Anda menemukannya.
+    </p>
+
+    <ul>
+      <li>✅ Elegan & Feminin</li>
+      <li>✅ Natural & Menyegarkan</li>
+      <li>✅ Romantis & Berkesan</li>
+      <li>✅ Modern & Tahan Lama</li>
+    </ul>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portofolio" class="portfolio">
+    <h2>Our Product Gallery</h2>
+    <div class="portfolio-grid">
+      <img src="bloom.png" alt="Bloom" />
+      <img src="noir.png" alt="Noir" />
+      <img src="pure dew.png" alt="Pure Dew" />
+      <img src="aurora.png" alt="Aurora" />
+    </div>
+  </section>
+
+  <!-- Message Us -->
+  <section class="message" id="messageForm">
+    <h2>Kirim Pesan</h2>
+    <div class="form-output-container">
+      <form id="form">
+        <label>Nama:
+          <input type="text" id="name" required />
+        </label>
+        <label>Tanggal Lahir:
+          <input type="date" id="birthdate" required />
+        </label>
+        <label>Jenis Kelamin:</label>
+        <div class="gender-group">
+          <label><input type="radio" name="gender" value="Laki-Laki" required /> Laki-Laki</label>
+          <label><input type="radio" name="gender" value="Perempuan" /> Perempuan</label>
+        </div>
+        <label>Pesan:
+          <textarea id="message" rows="4" required></textarea>
+        </label>
+        <button type="submit">Submit</button>
+      </form>
+
+      <div class="output-section" id="output"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    Created by Marlina Fragrance Co. © 2025
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
